@@ -3,7 +3,7 @@ Welcome! SportPredictifier is a modeling platform to estimate the chances of spo
 NOTE: Writing of documentation is in progress
 
 Contents:
-* [Model Design](https://github.com/JoeJimFlood/SportPredictifier/wiki/ModelDesign.md)
-* [User Guide](https://github.com/JoeJimFlood/SportPredictifier/wiki/UserGuide.md)
-* [Example: Forecasting Super Bowl LVIII](https://github.com/JoeJimFlood/SportPredictifier/wiki/SuperBowlLVIII.md)
-* [API Documentation](https://github.com/JoeJimFlood/SportPredictifier/wiki/API.md)
+* [Model Design](https://github.com/JoeJimFlood/SportPredictifier/wiki/ModelDesign)
+* [User Guide](https://github.com/JoeJimFlood/SportPredictifier/wiki/UserGuide)
+* [Example: Forecasting Super Bowl LVIII](https://github.com/JoeJimFlood/SportPredictifier/wiki/SuperBowlLVIII)
+* [API Documentation](https://github.com/JoeJimFlood/SportPredictifier/wiki/API)
