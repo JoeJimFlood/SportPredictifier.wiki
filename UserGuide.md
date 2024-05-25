@@ -1,0 +1,1 @@
+User guide for setting up and running SportPredictifier

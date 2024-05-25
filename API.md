@@ -1,0 +1,1 @@
+Descriptions of the functions used by SportPredictifier

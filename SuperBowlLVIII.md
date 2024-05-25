@@ -1,0 +1,1 @@
+On February 11, 2024, the Kansas City Chiefs and San Francisco 49ers battled in Super Bowl LVIII. Here is how SportPredictifier generated the forecasts to estimate the chances of each team winning the big game.

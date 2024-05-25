@@ -1,0 +1,1 @@
+The forecasts driven by SportPredictifier are largely driven by how each team does relative to their opponents' typical performances.
